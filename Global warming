@@ -1,0 +1,26 @@
+<!DOCTYPE html><html>
+<head>
+  <title>Global Warming - Assignment</title>
+</head>
+<body>
+  <h1>Global Warming: A Growing Crisis</h1>
+  <p>Understand the impact of global warming, its causes, effects and how we can fight it.</p>  <h2>What is Global Warming?</h2>
+  <p>Global warming refers to the long-term rise in Earth's average temperature due to human activities like burning fossil fuels and deforestation.</p>  <h2>Causes of Global Warming</h2>
+  <ul>
+    <li>Burning of Fossil Fuels (Coal, Oil, Natural Gas)</li>
+    <li>Deforestation</li>
+    <li>Industrial Emissions</li>
+    <li>Agricultural Practices</li>
+    <li>Waste Management</li>
+  </ul>  <h2>Effects of Global Warming</h2>
+  <p>The impacts of global warming include rising sea levels, melting glaciers, intense heatwaves, and loss of biodiversity.</p>
+  <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Melting glacier" width="400" />  <h2>More Images</h2>
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="City with smog" width="400" />
+  <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Forest" width="400" />  <h2>Videos</h2>
+  <p>Here are some YouTube videos to learn more about global warming:</p>
+  <iframe width="400" height="225" src="https://www.youtube.com/embed/EtW2rrLHs08" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+  <iframe width="400" height="225" src="https://www.youtube.com/embed/8V20S8XwJ4g" title="YouTube video player" frameborder="0" allowfullscreen></iframe>  <h2>What Can We Do?</h2>
+  <p>We can reduce global warming through renewable energy, energy conservation, reforestation, sustainable agriculture, and eco-friendly practices.</p>  <p><b>Prepared by:</b> Student (replace with your name)<br>
+     <b>College:</b> ABES Engineering College, Ghaziabad</p>
+</body>
+</html>
